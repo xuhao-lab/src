@@ -1,0 +1,4 @@
+herb_train_checkpoints/
+test_results/
+__pycache__/
+*.pth
